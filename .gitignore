@@ -1,0 +1,26 @@
+.gradle/
+build/
+run/
+out/
+test-server/
+.idea/
+.vscode/
+*.iml
+*.log
+*.class
+*.hprof
+hs_err_pid*
+replay_pid*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Local test helpers and downloaded binaries
+tools/lib/
+tools/probe-classes/
+tools/gson-test/
+tools/audio-test/
+tools/remaining-urls.txt
+tools/client-smoke.out
+tools/client-smoke.err

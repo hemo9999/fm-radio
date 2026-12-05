@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "fmradio",
+  "version": "${version}",
+  "name": "FM Radio",
+  "description": "A portable FM radio for Minecraft. Tune into real Arabic and international radio stations, including Quran recitation stations, streamed over the internet, with live track titles, presets and a proper amber LCD.",
+  "authors": [
+    "FM Radio contributors"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/fmradio/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.fmradio.FmRadioMod"
+    ],
+    "client": [
+      "com.fmradio.client.FmRadioClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

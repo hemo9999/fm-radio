@@ -1,0 +1,22 @@
+{
+  "item.fmradio.portable_radio": "راديو FM محمول",
+  "gui.fmradio.title": "راديو FM",
+  "gui.fmradio.subtitle": "نسخة الإنترنت",
+  "gui.fmradio.power.on": "على الهواء",
+  "gui.fmradio.power.off": "تشغيل",
+  "gui.fmradio.power.retry": "إعادة المحاولة",
+  "gui.fmradio.volume": "الصوت: %s%%",
+  "gui.fmradio.connecting": "جارٍ الضبط...",
+  "gui.fmradio.live": "مباشر",
+  "gui.fmradio.off": "مطفي",
+  "gui.fmradio.error": "خطأ",
+  "gui.fmradio.no_stations": "لا توجد محطات",
+  "gui.fmradio.now_playing": "يُبث الآن",
+  "gui.fmradio.stations": "المحطات",
+  "gui.fmradio.config_hint": "المحطات: config/fmradio/stations.json",
+  "gui.fmradio.mp3_hint": "بث MP3 عبر الإنترنت · زر R يعيد تحميل القائمة",
+  "gui.fmradio.footer": "اضغط على محطة أو الأرقام 1-8 · مرّر القائمة للمزيد",
+  "hud.fmradio.connecting": "جارٍ الضبط...",
+  "hud.fmradio.error": "خطأ في البث — افتح الراديو للتفاصيل",
+  "hud.fmradio.live": "مباشر"
+}

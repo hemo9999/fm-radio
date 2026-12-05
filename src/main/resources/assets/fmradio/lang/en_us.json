@@ -1,0 +1,22 @@
+{
+  "item.fmradio.portable_radio": "Portable FM Radio",
+  "gui.fmradio.title": "FM RADIO",
+  "gui.fmradio.subtitle": "INTERNET EDITION",
+  "gui.fmradio.power.on": "ON AIR",
+  "gui.fmradio.power.off": "POWER",
+  "gui.fmradio.power.retry": "RETRY",
+  "gui.fmradio.volume": "Volume: %s%%",
+  "gui.fmradio.connecting": "Tuning in...",
+  "gui.fmradio.live": "LIVE",
+  "gui.fmradio.off": "POWER OFF",
+  "gui.fmradio.error": "Error",
+  "gui.fmradio.no_stations": "No stations",
+  "gui.fmradio.now_playing": "NOW PLAYING",
+  "gui.fmradio.stations": "PRESETS",
+  "gui.fmradio.config_hint": "Stations: config/fmradio/stations.json",
+  "gui.fmradio.mp3_hint": "MP3 internet streams · R reloads the list",
+  "gui.fmradio.footer": "Click a preset or press 1-8 · Scroll the list for more",
+  "hud.fmradio.connecting": "Tuning in...",
+  "hud.fmradio.error": "Stream error — open the radio for details",
+  "hud.fmradio.live": "LIVE"
+}

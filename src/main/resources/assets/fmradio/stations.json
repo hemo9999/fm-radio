@@ -1,0 +1,207 @@
+{
+  "stations": [
+    {
+      "name": "Quran Radio Cairo",
+      "frequency": "98.2",
+      "band": "FM",
+      "genre": "Quran",
+      "url": "https://stream.radiojar.com/8s5u5tpdtwzuv"
+    },
+    {
+      "name": "Quran Radio Saudi",
+      "frequency": "",
+      "band": "WEB",
+      "genre": "Quran",
+      "url": "https://stream.radiojar.com/0tpy1h0kxtzuv"
+    },
+    {
+      "name": "Quran Radio Makkah",
+      "frequency": "",
+      "band": "WEB",
+      "genre": "Quran",
+      "url": "https://stream.radiojar.com/4wqre23fytzuv"
+    },
+    {
+      "name": "Quran Radio Algeria",
+      "frequency": "",
+      "band": "WEB",
+      "genre": "Quran",
+      "url": "https://webradio1.tda.dz:8001/Coran_64K.mp3"
+    },
+    {
+      "name": "Quran Radio Kuwait",
+      "frequency": "",
+      "band": "WEB",
+      "genre": "Quran",
+      "url": "https://serverkw.quran-uni.com:8024/;"
+    },
+    {
+      "name": "Al-Hussary Quran",
+      "frequency": "",
+      "band": "WEB",
+      "genre": "Quran",
+      "url": "https://qurango.net/radio/mahmoud_khalil_alhussary"
+    },
+    {
+      "name": "Ayat Al Quran",
+      "frequency": "",
+      "band": "WEB",
+      "genre": "Quran",
+      "url": "https://stream.zeno.fm/1fatuk10fkhvv"
+    },
+    {
+      "name": "Tartel Quran",
+      "frequency": "",
+      "band": "WEB",
+      "genre": "Quran",
+      "url": "https://live.trtel.vip/live"
+    },
+    {
+      "name": "Mosaique FM",
+      "frequency": "94.9",
+      "band": "FM",
+      "genre": "Tunisia",
+      "url": "http://radio.mosaiquefm.net:8000/mosalive"
+    },
+    {
+      "name": "Radio Mars",
+      "frequency": "98.0",
+      "band": "FM",
+      "genre": "Morocco",
+      "url": "https://radiomars.ice.infomaniak.ch/radiomars-128.mp3"
+    },
+    {
+      "name": "Mazaj FM",
+      "frequency": "103.1",
+      "band": "FM",
+      "genre": "Jordan",
+      "url": "https://mazajfm.ice.infomaniak.ch/mazajfm-192.mp3"
+    },
+    {
+      "name": "Sham FM",
+      "frequency": "95.2",
+      "band": "FM",
+      "genre": "Syria",
+      "url": "http://radioshamfm.grtvstream.com:8400/;"
+    },
+    {
+      "name": "Voice of Lebanon",
+      "frequency": "93.3",
+      "band": "FM",
+      "genre": "Lebanon",
+      "url": "https://l3.itworkscdn.net/itwaudio/9054/stream"
+    },
+    {
+      "name": "Virgin Radio Lebanon",
+      "frequency": "89.5",
+      "band": "FM",
+      "genre": "Lebanon · Pop",
+      "url": "https://stream.zeno.fm/dwxw3p9vea0uv"
+    },
+    {
+      "name": "Radio Hala",
+      "frequency": "",
+      "band": "FM",
+      "genre": "Jordan",
+      "url": "https://hala-alrayamedia.radioca.st/;"
+    },
+    {
+      "name": "Al Arabiya 99",
+      "frequency": "99.0",
+      "band": "FM",
+      "genre": "UAE",
+      "url": "https://stream.radiojar.com/s1mygd1frxquv"
+    },
+    {
+      "name": "Hayat FM",
+      "frequency": "",
+      "band": "FM",
+      "genre": "Jordan",
+      "url": "https://dc1.serverse.com/proxy/kjxwtpdt/stream"
+    },
+    {
+      "name": "Radio 9090",
+      "frequency": "90.9",
+      "band": "FM",
+      "genre": "Egypt",
+      "url": "https://9090streaming.mobtada.com/9090FMEGYPT"
+    },
+    {
+      "name": "Monte Carlo Doualiya",
+      "frequency": "",
+      "band": "WEB",
+      "genre": "Arabic",
+      "url": "https://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3"
+    },
+    {
+      "name": "BBC Arabic",
+      "frequency": "",
+      "band": "WEB",
+      "genre": "News",
+      "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_arabic_radio"
+    },
+    {
+      "name": "Sumer FM",
+      "frequency": "100.4",
+      "band": "FM",
+      "genre": "Iraq",
+      "url": "https://l3.itworkscdn.net/itwaudio/9012/stream"
+    },
+    {
+      "name": "Rotana FM",
+      "frequency": "88.0",
+      "band": "FM",
+      "genre": "Saudi Arabia",
+      "url": "http://philae.shoutca.st:8250/stream"
+    },
+    {
+      "name": "Classic FM",
+      "frequency": "100.0",
+      "band": "FM",
+      "genre": "UK · Classical",
+      "url": "https://media-ssl.musicradio.com/ClassicFMMP3"
+    },
+    {
+      "name": "Capital London",
+      "frequency": "95.8",
+      "band": "FM",
+      "genre": "UK · Pop",
+      "url": "https://media-ssl.musicradio.com/CapitalMP3"
+    },
+    {
+      "name": "TSF Jazz",
+      "frequency": "89.9",
+      "band": "FM",
+      "genre": "France · Jazz",
+      "url": "https://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3"
+    },
+    {
+      "name": "FIP",
+      "frequency": "105.1",
+      "band": "FM",
+      "genre": "France · Eclectic",
+      "url": "https://icecast.radiofrance.fr/fip-midfi.mp3"
+    },
+    {
+      "name": "Radio Paradise",
+      "frequency": "",
+      "band": "WEB",
+      "genre": "Eclectic",
+      "url": "https://stream.radioparadise.com/mp3-192"
+    },
+    {
+      "name": "BBC World Service",
+      "frequency": "",
+      "band": "WEB",
+      "genre": "News",
+      "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service"
+    },
+    {
+      "name": "LBC News",
+      "frequency": "1152",
+      "band": "AM",
+      "genre": "UK · News",
+      "url": "https://media-ssl.musicradio.com/LBCUKMP3"
+    }
+  ]
+}

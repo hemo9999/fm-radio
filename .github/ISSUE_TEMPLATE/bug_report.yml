@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a crash, a station that will not play, or a UI problem.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please include enough detail to reproduce the problem.
+        For audio problems, the station name and its stream URL are especially useful.
+
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version
+      description: The jar file name, for example fmradio-1.1.0.jar.
+      placeholder: fmradio-1.1.0.jar
+    validations:
+      required: true
+
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft / Fabric versions
+      description: Minecraft version, Fabric Loader version and Fabric API version.
+      placeholder: 1.21.1 / 0.19.5 / 0.116.19+1.21.1
+    validations:
+      required: true
+
+  - type: input
+    id: station
+    attributes:
+      label: Station (if audio-related)
+      description: The station name and URL from config/fmradio/stations.json.
+      placeholder: Quran Radio Cairo — https://...
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / crash report
+      description: Paste the relevant lines from logs/latest.log or the crash report.
+      render: text
